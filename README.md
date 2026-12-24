@@ -21,3 +21,7 @@ flowchart LR
 ```
 
 Only the Home and Services sections currently have navigation targets. Research, Team, Contact and the call-to-action button are design placeholders. No backend or form submission is included.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
